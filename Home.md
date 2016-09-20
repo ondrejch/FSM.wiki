@@ -3,6 +3,9 @@
 Adviser: Dr. Ondrej Chvala <ochvala@utk.edu>
 
 Student team
-* student1 <email>
-* student2 <email>
-* etc.
+* Colton Oldham <coldham3@vols.utk.edu>
+* Daniel Peffley <dpeffley@vols.utk.edu>
+* Duncan Brocklehurst <>
+* James Ghawaly <>
+* Will Cureton <>
+* Zach Bingham <>
