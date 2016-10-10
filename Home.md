@@ -11,7 +11,8 @@ Student team
      * Protecting personnel from radiation
 * Duncan Brocklehurst <>
      -
-* James Ghawaly <jghawaly@vols.utk.edu>
+* James Ghawaly *email: <jghawaly@vols.utk.edu>
+                *interests: Beam Port In, Detector Systems, Modeling.utk.edu>
      -
 * Will Cureton <wcureton@vols.utk.edu>
      -
