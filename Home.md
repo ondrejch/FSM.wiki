@@ -13,9 +13,9 @@ Student team
 * Duncan Brocklehurst <>
      -
 * James Ghawaly <jghawaly@vols.utk.edu>
-                * Detector Systems
-                * Beam Port In
-                * Modeling
+     * Detector Systems  
+     * Beam Port In  
+     * Modeling  
 * Will Cureton <wcureton@vols.utk.edu>
      -
 * Zach Bingham <>
