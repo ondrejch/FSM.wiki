@@ -17,7 +17,6 @@ Student team
      * Modeling
      * Heat Transfer Calculations
 * James Ghawaly <jghawaly@vols.utk.edu>  
-
      * Detector Systems  
      * Beam Port In  
      * Modeling  
