@@ -27,6 +27,6 @@ Student team
      * Heat Transfer Calculations
      * Licensing
 * Zach Bingham <zbingham@vols.utk.edu>
-     * 
-     * 
-     * 
+     * Modeling
+     * Room design
+     * Materials
