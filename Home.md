@@ -4,7 +4,9 @@ Adviser: Dr. Ondrej Chvala <ochvala@utk.edu>
 
 Student team
 * Colton Oldham <coldham3@vols.utk.edu>
-
+     * Geometry and Surfaces
+     * Modeling
+     * Criticality Safety
 * Daniel Peffley <dpeffley@vols.utk.edu>
      * Room Shielding
      * Cross section measurements
