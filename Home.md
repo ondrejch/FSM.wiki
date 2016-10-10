@@ -22,9 +22,10 @@ Student team
      * Beam Port In  
      * Modeling  
 * Will Cureton <wcureton@vols.utk.edu>
-     * 
-     * 
-     * 
+     * Materials
+     * Modeling
+     * Heat Transfer Calculations
+     * Licensing
 * Zach Bingham <>
      * 
      * 
