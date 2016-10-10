@@ -6,6 +6,6 @@ Student team
 * Colton Oldham <coldham3@vols.utk.edu>
 * Daniel Peffley <dpeffley@vols.utk.edu>
 * Duncan Brocklehurst <>
-* James Ghawaly <>
-* Will Cureton <>
+* James Ghawaly <jghawaly@vols.utk.edu>
+* Will Cureton <wcureton@vols.utk.edu>
 * Zach Bingham <>
