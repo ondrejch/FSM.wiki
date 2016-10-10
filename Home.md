@@ -12,7 +12,8 @@ Student team
      * Beam port out
 * Duncan Brocklehurst <>
      -
-* James Ghawaly <jghawaly@vols.utk.edu>
+* James Ghawaly <jghawaly@vols.utk.edu>  
+
      * Detector Systems  
      * Beam Port In  
      * Modeling  
